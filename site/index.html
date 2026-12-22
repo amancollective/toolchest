@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Toolchest: small apps for monday.com boards</title>
+  <meta name="description" content="Toolchest does the jobs monday.com almost does, right inside your boards: Autofill fills a column from the others, Rollup makes one report from several boards, and Repeat adds the recurring item. Free, open source, and you host it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#FBF8F4">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Toolchest" width="190" height="31">
+    <nav><a href="app/#demo">Try the demo</a><a href="https://github.com/amancollective/toolchest#install-it">Install</a><a href="https://github.com/amancollective/toolchest">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>The missing pieces for your <em>monday.com</em> boards.</h1>
+      <p>A field that should fill itself. A report that needs three boards. A step someone repeats every Friday because no automation quite fits. Toolchest does those jobs inside your boards, so your team stops copying things by hand.</p>
+      <p class="cta"><a class="btn primary" href="app/#demo">Try the demo</a><a class="btn" href="https://github.com/amancollective/toolchest#install-it">Install it</a></p>
+      <img class="shot" src="example.png" alt="Toolchest's dashboard: an Autofill rule that sets Client from the contact's email on new items, a Rollup counting 22 items across three boards with 7 late, and a Repeat rule that adds the Friday status report, next to a Client work board where Toolchest has filled in Fable & Co and Harbor Supply." width="1400" height="760">
+    </section>
+    <section class="card">
+      <h2>The apps</h2>
+      <ul class="feats">
+        <li><b>Autofill</b>Fills a column from the others on every new item: a client name from the contact's email, a due date three weekdays out, a designer from the kind of request, or text built from other columns.</li>
+        <li><b>Rollup</b>One report from several boards: items, done, open, late and stuck, and a total of any numbers column. It shows in the dashboard and can keep an item on a summary board up to date.</li>
+        <li><b>Repeat</b>Adds the recurring item on schedule, such as "Friday status report, Dec 18" every Friday at 9, with its status and due date filled in.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>How it works</h2>
+      <ol class="flow">
+        <li><b>Run Toolchest</b> on your own server, with Docker or on Render.</li>
+        <li><b>Connect monday.com</b> with an API token from your profile, under Developers.</li>
+        <li><b>Set it once.</b> Pick a board and what to fill or count. monday.com tells Toolchest about new items through a webhook, and Toolchest makes the change straight away.</li>
+      </ol>
+<pre>docker run -d -p 8080:8080 -v toolchest-data:/data \
+  -e TOOLCHEST_PASSWORD='choose-a-long-password' \
+  -e TOOLCHEST_PUBLIC_URL='https://toolchest.yourcompany.com' \
+  toolchest</pre>
+    </section>
+    <section class="card">
+      <h2>Want help?</h2>
+      <p>Toolchest is made by Aman Dudeja. To get it set up for your boards, or a new app for the gap you have, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Toolchest is open source under the GNU AGPL, version 3. The demo's boards, people and companies are made up. monday.com is a trademark of its owner; Toolchest isn't made by monday.com or connected with it.</footer>
+</body>
+</html>

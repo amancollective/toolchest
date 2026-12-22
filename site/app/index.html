@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#FBF8F4">
+<title>Toolchest</title>
+<link rel="icon" href="../favicon.svg">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="demo-bar" id="demo-bar" hidden>Demo with a made-up monday.com account, all in this tab. Nothing is sent anywhere. <a href="../">About Toolchest</a></div>
+<section id="login" class="login" hidden>
+  <img src="../logo.svg" alt="Toolchest" width="220" height="35">
+  <form id="login-form">
+    <label>Password <input type="password" id="login-password" autocomplete="current-password" required></label>
+    <button class="btn primary" type="submit">Sign in</button>
+    <p class="error" id="login-error" role="alert"></p>
+  </form>
+</section>
+<div id="shell" class="shell" hidden>
+  <nav class="side" aria-label="Main">
+    <a class="brand" href="#/"><img src="../logo.svg" alt="Toolchest" width="170" height="27"></a>
+    <a href="#/" data-nav="home">Apps</a>
+    <a href="#/boards" data-nav="boards" hidden>Boards</a>
+    <a href="#/history" data-nav="history">History</a>
+    <a href="#/settings" data-nav="settings">Settings</a>
+    <p class="care">Toolchest changes only the boards you set up rules for, and Autofill only fills empty cells unless you tell it to replace them.</p>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<p class="toast" id="toast" role="status" hidden></p>
+<script src="../shared/engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
